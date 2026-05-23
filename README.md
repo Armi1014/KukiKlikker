@@ -7,7 +7,7 @@
     <a href="https://github.com/Armi1014/KukiKlikker/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Armi1014/KukiKlikker/actions/workflows/ci.yml/badge.svg" /></a>
     <img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white" />
     <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0f172a" />
-    <img alt="License" src="https://img.shields.io/badge/license-not%20selected-lightgrey" />
+    <a href="LICENSE.md"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green" /></a>
   </p>
 </div>
 
@@ -114,4 +114,6 @@ The game includes image and audio assets under `skins/`, `backgrounds/`, `songs/
 
 ## License
 
-No open-source license has been selected yet. Add a `LICENSE` file before granting reuse or redistribution rights for the code or bundled assets.
+The source code is available under the MIT License. See `LICENSE.md`.
+
+Bundled game assets are documented separately when their source or license is known. Do not reuse assets outside this project unless their redistribution rights are clear.
