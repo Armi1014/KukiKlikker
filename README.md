@@ -11,6 +11,10 @@
   </p>
 </div>
 
+## Screenshot
+
+![Kuki Klikker gameplay screenshot](docs/screenshots/KukiKlikker.png)
+
 ## Overview
 
 Kuki Klikker is a desktop idle/clicker game built with Python and Tkinter. The game starts simple, then expands into passive production, upgrades, XP levels, prestige progression, random events, merchant wagers, cosmetics, songs, dimensions, achievements, and optional PlayFab leaderboard/cloud-save sync.
