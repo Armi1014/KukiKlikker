@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "click": {
+    "base_value": 1.0,
+    "upgrade_step": 1.12,
+    "max_level": 60
+  },
+  "buildings": [
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "base_cost": 15,
+      "growth": 1.165,
+      "base_cps": 0.08,
+      "unlock_lifetime": 0
+    },
+    {
+      "id": "assistant",
+      "name": "Grandma",
+      "base_cost": 100,
+      "growth": 1.165,
+      "base_cps": 0.8,
+      "unlock_lifetime": 75
+    },
+    {
+      "id": "oven",
+      "name": "Oven",
+      "base_cost": 1100,
+      "growth": 1.165,
+      "base_cps": 6.4,
+      "unlock_lifetime": 800
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "base_cost": 9000,
+      "growth": 1.16,
+      "base_cps": 37.6,
+      "unlock_lifetime": 7000
+    },
+    {
+      "id": "factory",
+      "name": "Factory",
+      "base_cost": 65000,
+      "growth": 1.16,
+      "base_cps": 208.0,
+      "unlock_lifetime": 50000
+    },
+    {
+      "id": "mine",
+      "name": "Mine",
+      "base_cost": 460000,
+      "growth": 1.165,
+      "base_cps": 1120.0,
+      "unlock_lifetime": 350000
+    },
+    {
+      "id": "portal",
+      "name": "Portal",
+      "base_cost": 3740000,
+      "growth": 1.17,
+      "base_cps": 6240.0,
+      "unlock_lifetime": 3000000
+    },
+    {
+      "id": "reactor",
+      "name": "Nuclear Cookie Reactor",
+      "base_cost": 31680000,
+      "growth": 1.175,
+      "base_cps": 35200.0,
+      "unlock_lifetime": 25000000
+    },
+    {
+      "id": "time_lab",
+      "name": "Time Lab",
+      "base_cost": 1000000000,
+      "growth": 1.175,
+      "base_cps": 35200.0,
+      "unlock_lifetime": 25000000,
+      "max_owned": 1
+    }
+  ],
+  "building_milestones": {
+    "thresholds": [
+      10,
+      25,
+      50
+    ],
+    "multiplier_each": 2.0
+  },
+  "upgrades": {
+    "click_power": {
+      "name": "Click Power",
+      "base_cost": 30,
+      "growth": 1.32,
+      "max_level": 60
+    },
+    "crit_chance": {
+      "name": "Crit Chance",
+      "base_cost": 600,
+      "growth": 1.2,
+      "max_level": 56,
+      "step": 0.005,
+      "base": 0.07,
+      "cap": 0.35
+    },
+    "crit_power": {
+      "name": "Crit Power",
+      "base_cost": 1100,
+      "growth": 1.22,
+      "max_level": 40,
+      "step": 0.1,
+      "base": 2.0,
+      "softcap_start": 5.0,
+      "softcap_rate": 0.45
+    },
+    "xp_boost": {
+      "name": "XP Boost",
+      "base_cost": 900,
+      "growth": 1.19,
+      "max_level": 50,
+      "step": 0.06
+    }
+  },
+  "prestige": {
+    "p0": 450000.0,
+    "alpha": 0.50,
+    "k": 0.08,
+    "divisor": 75.0,
+    "curve_exponent": 0.9,
+    "recommend_min_gain_factor": 1.5,
+    "recommend_max_gain_factor": 3.0
+  },
+  "softcaps": {
+    "passive_cps_start": 3000000.0,
+    "passive_cps_exponent": 0.82
+  },
+  "merchant": {
+    "win_chance": 0.47
+  }
+}

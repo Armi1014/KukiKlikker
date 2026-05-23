@@ -1,0 +1,66 @@
+# Python caches and tooling output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+coverage.xml
+htmlcov/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment and credential files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.token
+*.secret
+
+# Local game state and backups
+savegame.json
+savegame.*.json
+*.save
+*.bak
+*.tmp
+
+# Build and release output
+build/
+dist/
+artifacts/
+output/
+tmp/
+*.exe
+*.msi
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.sha256
+*.log
+*.json.log
+
+# Local editor and OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unfinished browser-port scratch work. Remove this rule when web/ has
+# production-ready CSS, JavaScript, and release docs.
+web/
